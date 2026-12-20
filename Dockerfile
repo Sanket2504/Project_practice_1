@@ -1,6 +1,6 @@
 FROM openjdk:17
 
-MAINTAINER <Ashok Bollepalli>
+MAINTAINER <Sanket Meshram>
 
 COPY target/products_api.jar  /usr/app/
 
