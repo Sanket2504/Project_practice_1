@@ -10,7 +10,11 @@ public class EcommerceBackendApplication {
 		SpringApplication.run(EcommerceBackendApplication.class, args);
 		int j = 10;
                 int k = 20;
+
                 int l = 30;
+
+		char  c = 'g';
+
 		
 	}
 
