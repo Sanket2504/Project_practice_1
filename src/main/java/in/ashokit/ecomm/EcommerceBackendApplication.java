@@ -6,6 +6,15 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class EcommerceBackendApplication {
 
+
+
+// jira - 102
+public void m2() {
+
+     int m = 20;
+     int k = 30; 
+}
+
 	public static void main(String[] args) {
 		SpringApplication.run(EcommerceBackendApplication.class, args);
 		int j = 10;
