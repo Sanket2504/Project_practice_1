@@ -1,6 +1,6 @@
 FROM openjdk:17
 
-MAINTAINER <Sanket Meshram>
+MAINTAINER <Sanket Meshram_practics>
 
 COPY target/products_api.jar  /usr/app/
 
