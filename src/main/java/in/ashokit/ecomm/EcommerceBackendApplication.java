@@ -24,6 +24,14 @@ public void m2() {
 
 		char  c = 'g';
          boolean status = false;
+
+// jira-101
+   public void m1()
+  {
+    int a = 10;
+    int b = 20;
+
+   }
 		
 	}
 
